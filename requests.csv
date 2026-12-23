@@ -1,0 +1,9 @@
+id,customer,channel,subject,received,status,priority
+REQ-001,Ahmed Al-Balushi,Email,Address change request,2026-12-18,Open,Normal
+REQ-002,Sara Al-Harthy,Phone,Urgent delivery delay,2026-12-17,Open,Urgent
+REQ-003,Khalid Al-Rashdi,Email,Invoice copy request,2026-12-19,Open,Normal
+REQ-004,Mariam Al-Saadi,Email,Complaint about damaged item,2026-12-16,In Progress,High
+REQ-005,Omar Al-Farsi,Phone,Password reset help,2026-12-19,Closed,Normal
+REQ-006,Noor Al-Amri,Email,Refund status enquiry,2026-12-15,Open,High
+REQ-007,Yusuf Al-Hinai,Email,Delivery schedule question,2026-12-19,Open,Normal
+REQ-008,Laila Al-Zadjali,Phone,Urgent account access issue,2026-12-18,In Progress,Urgent
